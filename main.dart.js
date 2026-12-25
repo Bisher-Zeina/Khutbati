@@ -23935,7 +23935,7 @@ if(s==null)s=""
 q=A.bs($.aJ.Z().a.h(0,"umosque"))
 if((q==null?"":q).length===0)q=""
 else{q=A.bs($.aJ.Z().a.h(0,"umosque"))
-q=" \u2014 \u062c\u0627\u0645\u0639 "+(q==null?"":q)}r="\n\u0645\u0646: "+s+q}return"\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647\n\n"+p+"\n\n\u2014 \u0645\u0644\u0627\u062d\u0638\u0627\u062a \u0639\u0644\u0649 \u062a\u0637\u0628\u064a\u0642 \u062e\u0637\u0628\u062a\u064a (\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.20)"+r},
+q=" \u2014 \u062c\u0627\u0645\u0639 "+(q==null?"":q)}r="\n\u0645\u0646: "+s+q}return"\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647 \u0648\u0628\u0631\u0643\u0627\u062a\u0647\n\n"+p+"\n\n\u2014 \u0645\u0644\u0627\u062d\u0638\u0627\u062a \u0639\u0644\u0649 \u062a\u0637\u0628\u064a\u0642 \u062e\u0637\u0628\u062a\u064a (\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.21)"+r},
 aW8(){var s=0,r=A.r(t.S),q,p
 var $async$aW8=A.t(function(a,b){if(a===1)return A.o(b,r)
 for(;;)switch(s){case 0:p=0
@@ -23968,7 +23968,7 @@ e=A.bs($.aJ.Z().a.h(0,"uname"))
 if(e==null)e=""
 d=A.bs($.aJ.Z().a.h(0,"umosque"))
 s=7
-return A.k(l.fi(A.uv(A.b([A.b1k(B.bS.du(B.bk.FJ(A.aA(["app","khutbati","format",1,"version","1.0.20","date",k,"user",i,"edits",h,"variants",g,"delivered",f,"profile",A.aA(["name",e,"mosque",d==null?"":d],j,j)],j,t.z),null)),"application/octet-stream","khutbati-backup-"+A.hy(n)+A.l(m.$1(A.kA(n)))+A.l(m.$1(A.lR(n)))+".khb")],t.FQ),"\u0646\u0633\u062e\u0629 \u0627\u062d\u062a\u064a\u0627\u0637\u064a\u0629 \u0645\u0646 \u062e\u0637\u0628\u062a\u064a",null,null)),$async$aPp)
+return A.k(l.fi(A.uv(A.b([A.b1k(B.bS.du(B.bk.FJ(A.aA(["app","khutbati","format",1,"version","1.0.21","date",k,"user",i,"edits",h,"variants",g,"delivered",f,"profile",A.aA(["name",e,"mosque",d==null?"":d],j,j)],j,t.z),null)),"application/octet-stream","khutbati-backup-"+A.hy(n)+A.l(m.$1(A.kA(n)))+A.l(m.$1(A.lR(n)))+".khb")],t.FQ),"\u0646\u0633\u062e\u0629 \u0627\u062d\u062a\u064a\u0627\u0637\u064a\u0629 \u0645\u0646 \u062e\u0637\u0628\u062a\u064a",null,null)),$async$aPp)
 case 7:s=1
 break
 p=2
@@ -24076,8 +24076,8 @@ bnc(a4){var s=0,r=A.r(t.H),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3
 var $async$NZ=A.t(function(a5,a6){if(a5===1){o.push(a6)
 s=p}for(;;)switch(s){case 0:a0=A.bs($.aJ.Z().a.h(0,"lastVer"))
 s=3
-return A.k($.aJ.Z().dI("String","lastVer","1.0.20"),$async$NZ)
-case 3:if(a0==null||a0==="1.0.20"){s=1
+return A.k($.aJ.Z().dI("String","lastVer","1.0.21"),$async$NZ)
+case 3:if(a0==null||a0==="1.0.21"){s=1
 break}p=5
 a2=t.f
 a3=B.bk
@@ -24091,7 +24091,7 @@ f=g.ff(g)
 B.c.h1(f,new A.aRM())
 l=f
 for(g=l,e=g.length,d=t.j,c=0;c<g.length;g.length===e||(0,A.C)(g),++c){k=g[c]
-if(A.aVq(k,a0)&&!A.aVq(k,"1.0.20")){j=A.b([],h)
+if(A.aVq(k,a0)&&!A.aVq(k,"1.0.21")){j=A.b([],h)
 for(b=J.aN(d.a(J.bx(n,k)));b.v();){i=b.gL()
 J.dS(j,A.l(i))}J.aXs(m,j)}}if(J.b8(m)===0||a4.e==null){s=1
 break}s=9
@@ -24447,7 +24447,7 @@ o=A.d_(p.a.h(0,"libver"))
 if(o==null)o=0
 n=$
 s=4
-return A.k(A.a7l("khutbati_library",new A.aQM(),13,o,new A.aQN(p)),$async$hO)
+return A.k(A.a7l("khutbati_library",new A.aQM(),14,o,new A.aQN(p)),$async$hO)
 case 4:q=n.b37=b
 s=1
 break
@@ -24772,8 +24772,8 @@ if(q&&s.length===0)return""
 q=q?"\u0623\u062d\u062f \u0645\u0633\u062a\u062e\u062f\u0645\u064a \u0627\u0644\u062a\u0637\u0628\u064a\u0642":"\u0627\u0644\u0634\u064a\u062e "+p
 r=s.length===0?"":"\u060c \u062e\u0637\u064a\u0628 \u062c\u0627\u0645\u0639 "+s
 return"\u0623\u0646\u0627 "+q+r+"\n"},
-b4n(a){return A.B2(a,"https://wa.me/963969602951?text="+A.ep(2,"\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647\u060c\n"+A.b4c()+"\u0628\u062e\u0635\u0648\u0635 \u062a\u0637\u0628\u064a\u0642 \u062e\u0637\u0628\u062a\u064a (\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.20): ",B.a_,!1))},
-b4m(a){return A.B2(a,u.bj+A.ep(2,"\u062a\u0637\u0628\u064a\u0642 \u062e\u0637\u0628\u062a\u064a - \u0645\u0642\u062a\u0631\u062d \u0623\u0648 \u062a\u0635\u0648\u064a\u0628",B.a_,!1)+"&body="+A.ep(2,"\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647\u060c\n"+A.b4c()+"\n\n\n\u0627\u0644\u0625\u0635\u062f\u0627\u0631: 1.0.20",B.a_,!1))},
+b4n(a){return A.B2(a,"https://wa.me/963969602951?text="+A.ep(2,"\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647\u060c\n"+A.b4c()+"\u0628\u062e\u0635\u0648\u0635 \u062a\u0637\u0628\u064a\u0642 \u062e\u0637\u0628\u062a\u064a (\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.21): ",B.a_,!1))},
+b4m(a){return A.B2(a,u.bj+A.ep(2,"\u062a\u0637\u0628\u064a\u0642 \u062e\u0637\u0628\u062a\u064a - \u0645\u0642\u062a\u0631\u062d \u0623\u0648 \u062a\u0635\u0648\u064a\u0628",B.a_,!1)+"&body="+A.ep(2,"\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0631\u062d\u0645\u0629 \u0627\u0644\u0644\u0647\u060c\n"+A.b4c()+"\n\n\n\u0627\u0644\u0625\u0635\u062f\u0627\u0631: 1.0.21",B.a_,!1))},
 b49(a){var s=A.bv("\\d+",!0,!1).lO(0,a)
 s=A.xy(s,new A.aPd(),A.m(s).i("H.E"),t.S)
 s=A.Z(s,A.m(s).i("H.E"))
@@ -98418,7 +98418,7 @@ A.aRM.prototype={
 $2(a,b){return A.aVq(a,b)?1:-1},
 $S:543}
 A.aRN.prototype={
-$1(a){var s=null,r=A.a7("\u0645\u0627 \u0627\u0644\u062c\u062f\u064a\u062f \u0641\u064a \u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.20",s,s,s,s,s,s,s,s),q=this.a
+$1(a){var s=null,r=A.a7("\u0645\u0627 \u0627\u0644\u062c\u062f\u064a\u062f \u0641\u064a \u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.21",s,s,s,s,s,s,s,s),q=this.a
 q=A.lY(A.a7(new A.ae(q,new A.aRK(),A.a0(q).i("ae<1,u>")).bD(0,"\n"),s,s,s,s,B.aik,s,s,s),s,B.J,s,s,s,B.W)
 return A.ej(A.ix(A.b([A.kl(B.amV,new A.aRL(a))],t.p),s,q,r),B.P)},
 $S:16}
@@ -99151,7 +99151,7 @@ A.aQM.prototype={
 $0(){return A.a6Y("assets/lib")},
 $S:244}
 A.aQN.prototype={
-$0(){return this.a.dI("Int","libver",13)},
+$0(){return this.a.dI("Int","libver",14)},
 $S:94}
 A.iy.prototype={}
 A.DH.prototype={}
@@ -124610,7 +124610,7 @@ B.db=new A.nS(2,"center")
 B.alM=new A.ak("\u064a\u0628\u062d\u062b \u0641\u064a \u0643\u0644 \u0623\u062d\u0627\u062f\u064a\u062b \u0627\u0644\u0643\u062a\u0628 \u0627\u0644\u0633\u0628\u0639\u0629 \u062f\u0641\u0639\u0629 \u0648\u0627\u062d\u062f\u0629\u060c \u0648\u0627\u0644\u0628\u062d\u062b \u0628\u062a\u0643\u0645\u0644\u0629 \u0623\u0648\u0627\u0626\u0644 \u0627\u0644\u0643\u0644\u0645\u0627\u062a: \u0627\u0643\u062a\u0628 \xab\u0635\u0644\u0627 \u062c\u0645\u0627\u0639\xbb \u062a\u062c\u062f \u0623\u062d\u0627\u062f\u064a\u062b \u0635\u0644\u0627\u0629 \u0627\u0644\u062c\u0645\u0627\u0639\u0629.",null,B.pp,B.db,null,null,null,null,null,null,null)
 B.a9K=new A.aE(B.td,B.alM,null)
 B.K6=new A.hY(B.Z,null,null,B.a9K,null)
-B.amO=new A.ak("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.20",null,null,null,null,null,null,null,null,null,null)
+B.amO=new A.ak("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.21",null,null,null,null,null,null,null,null,null,null)
 B.K7=new A.hY(B.Z,null,null,B.amO,null)
 B.K8=new A.C2(null,null,null,null,null,null,null,null,null,null)
 B.eO=new A.wl(0,0,"none")
