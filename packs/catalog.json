@@ -1,0 +1,88 @@
+[
+ {
+  "id": "t2",
+  "kind": "tafsir",
+  "tid": 2,
+  "title": "تفسير ابن كثير",
+  "file": "t_2_v1.db.gz",
+  "size": 5864486,
+  "ver": 1
+ },
+ {
+  "id": "t3",
+  "kind": "tafsir",
+  "tid": 3,
+  "title": "تفسير القرطبي",
+  "file": "t_3_v1.db.gz",
+  "size": 8547016,
+  "ver": 1
+ },
+ {
+  "id": "t4",
+  "kind": "tafsir",
+  "tid": 4,
+  "title": "تفسير الطبري",
+  "file": "t_4_v1.db.gz",
+  "size": 8168474,
+  "ver": 1
+ },
+ {
+  "id": "t5",
+  "kind": "tafsir",
+  "tid": 5,
+  "title": "تفسير البغوي",
+  "file": "t_5_v1.db.gz",
+  "size": 3659033,
+  "ver": 1
+ },
+ {
+  "id": "h_abudawud",
+  "kind": "hadith",
+  "book": "سنن أبي داود",
+  "title": "سنن أبي داود",
+  "file": "h_abudawud_v1.db.gz",
+  "size": 1867437,
+  "ver": 1,
+  "items": 5272
+ },
+ {
+  "id": "h_tirmidhi",
+  "kind": "hadith",
+  "book": "جامع الترمذي",
+  "title": "جامع الترمذي",
+  "file": "h_tirmidhi_v1.db.gz",
+  "size": 1842905,
+  "ver": 1,
+  "items": 3924
+ },
+ {
+  "id": "h_nasai",
+  "kind": "hadith",
+  "book": "سنن النسائي",
+  "title": "سنن النسائي",
+  "file": "h_nasai_v1.db.gz",
+  "size": 1634345,
+  "ver": 1,
+  "items": 5679
+ },
+ {
+  "id": "h_ibnmajah",
+  "kind": "hadith",
+  "book": "سنن ابن ماجه",
+  "title": "سنن ابن ماجه",
+  "file": "h_ibnmajah_v1.db.gz",
+  "size": 1317902,
+  "ver": 1,
+  "items": 4338
+ },
+ {
+  "id": "h_musnad",
+  "kind": "hadith",
+  "book": "مسند أحمد",
+  "title": "مسند أحمد",
+  "file": "h_musnad_v1.db.gz",
+  "size": 10064477,
+  "ver": 1,
+  "items": 26731
+ }
+]
