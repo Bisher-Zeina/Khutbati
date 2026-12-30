@@ -84,5 +84,45 @@
   "size": 10064477,
   "ver": 1,
   "items": 26731
+ },
+ {
+  "id": "h_darimi",
+  "kind": "hadith",
+  "book": "سنن الدارمي",
+  "title": "سنن الدارمي",
+  "file": "h_darimi_v1.db.gz",
+  "size": 969062,
+  "ver": 1,
+  "items": 3565
+ },
+ {
+  "id": "h_muwatta",
+  "kind": "hadith",
+  "book": "موطأ مالك",
+  "title": "موطأ مالك",
+  "file": "h_muwatta_v1.db.gz",
+  "size": 670161,
+  "ver": 1,
+  "items": 1893
+ },
+ {
+  "id": "h_mustadrak",
+  "kind": "hadith",
+  "book": "المستدرك على الصحيحين",
+  "title": "المستدرك على الصحيحين",
+  "file": "h_mustadrak_v1.db.gz",
+  "size": 6707208,
+  "ver": 1,
+  "items": 9018
+ },
+ {
+  "id": "h_ibnhibban",
+  "kind": "hadith",
+  "book": "صحيح ابن حبان",
+  "title": "صحيح ابن حبان",
+  "file": "h_ibnhibban_v1.db.gz",
+  "size": 3888027,
+  "ver": 1,
+  "items": 7490
  }
 ]
