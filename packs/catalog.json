@@ -124,5 +124,14 @@
   "size": 3912624,
   "ver": 3,
   "items": 6949
+ },
+ {
+  "id": "a_wadii",
+  "kind": "asbab",
+  "title": "أسباب النزول (الصحيح المسند للوادعي)",
+  "file": "a_wadii_v1.db.gz",
+  "size": 124192,
+  "ver": 1,
+  "items": 168
  }
 ]
