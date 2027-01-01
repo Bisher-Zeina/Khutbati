@@ -91,7 +91,7 @@
   "book": "سنن الدارمي",
   "title": "سنن الدارمي",
   "file": "h_darimi_v2.db.gz",
-  "size": 971833,
+  "size": 971534,
   "ver": 2,
   "items": 3545
  },
@@ -101,7 +101,7 @@
   "book": "موطأ مالك",
   "title": "موطأ مالك",
   "file": "h_muwatta_v3.db.gz",
-  "size": 672796,
+  "size": 672677,
   "ver": 3,
   "items": 1832
  },
@@ -111,7 +111,7 @@
   "book": "المستدرك على الصحيحين",
   "title": "المستدرك على الصحيحين",
   "file": "h_mustadrak_v1.db.gz",
-  "size": 6707208,
+  "size": 6707099,
   "ver": 1,
   "items": 9018
  },
@@ -121,7 +121,7 @@
   "book": "صحيح ابن حبان",
   "title": "صحيح ابن حبان",
   "file": "h_ibnhibban_v2.db.gz",
-  "size": 3871931,
+  "size": 3871911,
   "ver": 2,
   "items": 6949
  }
