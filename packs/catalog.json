@@ -142,5 +142,14 @@
   "size": 915684,
   "ver": 1,
   "items": 3001
+ },
+ {
+  "id": "g_qutaybah",
+  "kind": "gharib",
+  "title": "غريب القرآن (ابن قتيبة)",
+  "file": "g_qutaybah_v1.db.gz",
+  "size": 258884,
+  "ver": 1,
+  "items": 2308
  }
 ]
