@@ -133,5 +133,14 @@
   "size": 125561,
   "ver": 2,
   "items": 196
+ },
+ {
+  "id": "i_ukbari",
+  "kind": "irab",
+  "title": "إعراب القرآن (التبيان للعكبري)",
+  "file": "i_ukbari_v1.db.gz",
+  "size": 915684,
+  "ver": 1,
+  "items": 3001
  }
 ]
