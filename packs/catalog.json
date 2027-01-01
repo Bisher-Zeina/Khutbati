@@ -90,9 +90,9 @@
   "kind": "hadith",
   "book": "سنن الدارمي",
   "title": "سنن الدارمي",
-  "file": "h_darimi_v2.db.gz",
-  "size": 971534,
-  "ver": 2,
+  "file": "h_darimi_v3.db.gz",
+  "size": 986665,
+  "ver": 3,
   "items": 3545
  },
  {
@@ -100,9 +100,9 @@
   "kind": "hadith",
   "book": "موطأ مالك",
   "title": "موطأ مالك",
-  "file": "h_muwatta_v3.db.gz",
-  "size": 672677,
-  "ver": 3,
+  "file": "h_muwatta_v4.db.gz",
+  "size": 682463,
+  "ver": 4,
   "items": 1832
  },
  {
@@ -110,9 +110,9 @@
   "kind": "hadith",
   "book": "المستدرك على الصحيحين",
   "title": "المستدرك على الصحيحين",
-  "file": "h_mustadrak_v1.db.gz",
-  "size": 6707099,
-  "ver": 1,
+  "file": "h_mustadrak_v2.db.gz",
+  "size": 6752852,
+  "ver": 2,
   "items": 9018
  },
  {
@@ -120,9 +120,9 @@
   "kind": "hadith",
   "book": "صحيح ابن حبان",
   "title": "صحيح ابن حبان",
-  "file": "h_ibnhibban_v2.db.gz",
-  "size": 3871911,
-  "ver": 2,
+  "file": "h_ibnhibban_v3.db.gz",
+  "size": 3912624,
+  "ver": 3,
   "items": 6949
  }
 ]
